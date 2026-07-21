@@ -122,7 +122,7 @@ function ManageProfile() {
             name="title"
             value={profile.title}
             onChange={handleChange}
-            placeholder="Example: Frontend Developer • IT Support"
+            placeholder="Example: FullStack Developer • IT Support"
             required
           />
         </div>
